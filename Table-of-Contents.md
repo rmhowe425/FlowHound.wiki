@@ -1,0 +1,2 @@
+# Langflow Vulnerabilities
+* ## [CVE‐2026‐9198 | Langflow unauth RCE vulnerability](https://github.com/rmhowe425/FlowHound/wiki/CVE%E2%80%902026%E2%80%909198-%7C-Langflow-unauth-RCE-vulnerability)
