@@ -3,3 +3,4 @@
 * ## [CVE‐2026‐19286 | Langflow authenticated RCE vulnerability](https://github.com/rmhowe425/FlowHound/wiki/CVE%E2%80%902026%E2%80%9019286-%7C-Langflow-authenticated-RCE-vulnerability)
 * ## [CVE‐2026‐19295 | Langflow authenticated RCE vulnerability](https://github.com/rmhowe425/FlowHound/wiki/CVE%E2%80%902026%E2%80%9019295-%7C-Langflow-authenticated-RCE-vulnerability)
 * ## [CVE‐2026‐10134 | Langflow authenticated RCE vulnerability](https://github.com/rmhowe425/FlowHound/wiki/CVE%E2%80%902026%E2%80%9010134-%7C-Langflow-authenticated-RCE-vulnerability)
+* ## [CVE‐2026‐5027 | Langflow Authenticated RCE vulnerability](https://github.com/rmhowe425/FlowHound/wiki/CVE%E2%80%902026%E2%80%905027-%7C-Langflow-Authenticated-RCE-vulnerability)
