@@ -11,4 +11,4 @@
 * ## [CVE‐2026‐93674 | Langflow Authenticated RCE Vulnerability](https://github.com/rmhowe425/FlowHound/wiki/CVE%E2%80%902026%E2%80%9093674-%7C-Langflow-Authenticated-RCE-Vulnerability)
 
 # MLFlow Vulnerabilities
-## [CVE‐2023-1177 | Unauthenticated Path Traversal & File Read Vulnerability](https://github.com/rmhowe425/FlowHound/wiki/CVE%E2%80%902026%E2%80%9093674-%7C-Langflow-Authenticated-RCE-Vulnerability)
+## [CVE‐2023-1177 | Unauthenticated Path Traversal & File Read Vulnerability](https://github.com/rmhowe425/FlowHound/wiki/CVE%E2%80%902023%E2%80%901177-%7C-Unauthenticated-Path-Traversal-&-File-Read-Vulnerability)
