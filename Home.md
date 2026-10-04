@@ -12,3 +12,4 @@
 
 # MLFlow Vulnerabilities
 * ## [CVE‐2023-1177 | Unauthenticated Path Traversal & File Read Vulnerability](https://github.com/rmhowe425/FlowHound/wiki/CVE%E2%80%902023%E2%80%901177-%7C-Unauthenticated-Path-Traversal-&-File-Read-Vulnerability)
+* ## [CVE‐2024‐27132 | Authenticated SSRF Vulnerability](https://github.com/rmhowe425/FlowHound/wiki/CVE%E2%80%902024%E2%80%9027132-%7C-Authenticated-SSRF-Vulnerability)
